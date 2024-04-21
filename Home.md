@@ -13,6 +13,6 @@ Where to start? Right here!
 Here is a list of pages to guide you to setting up and using GateNetwork on your servers:
 
 * Installation & set up
-* Gate network rules
-* Gate usage
-* Commands
+* [Gate network rules](https://github.com/daemongaming/GateNetwork/wiki/Gate-network-rules)
+* [Gate usage](https://github.com/daemongaming/GateNetwork/wiki/Gate-usage)
+* [Commands](https://github.com/daemongaming/GateNetwork/wiki/Commands)
