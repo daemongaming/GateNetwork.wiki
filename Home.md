@@ -2,8 +2,10 @@
 
 ***
 
-### Welcome to the GateNetwork wiki!
+### Welcome!
 ***
+Welcome to the GateNetwork wiki!
+
 GateNetwork is a **Minecraft plugin** for **multiworld portals with support for multiple servers**.
 
 Where to start? Right here!
