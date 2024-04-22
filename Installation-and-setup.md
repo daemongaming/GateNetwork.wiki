@@ -18,8 +18,6 @@ If it does not work, ensure that the database has generated two travels named "g
 
 Otherwise, please report any issues in the Issues section for the project here on GitHub.
 
-***
-
 ## Setup
 
 *Coming soon.*
