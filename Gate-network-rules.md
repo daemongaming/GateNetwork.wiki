@@ -23,4 +23,4 @@ A wormhole connection can be closed manually when the dialer interacts with the 
 
 ***
 
-<< [Gate network rules](https://github.com/daemongaming/GateNetwork/wiki/Gate-network-rules) | [Gate usage](https://github.com/daemongaming/GateNetwork/wiki/Gate-usage) >>
+<< [Installation & setup](https://github.com/daemongaming/GateNetwork/wiki/Installation-and-setup) | [Gate usage](https://github.com/daemongaming/GateNetwork/wiki/Gate-usage) >>
