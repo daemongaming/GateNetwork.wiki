@@ -21,3 +21,7 @@ Otherwise, please report any issues in the Issues section for the project here o
 ## Setup
 
 *Coming soon.*
+
+***
+
+<< [Home](https://github.com/daemongaming/GateNetwork/wiki) | [Gate network rules](https://github.com/daemongaming/GateNetwork/wiki/Gate-network-rules) >>
