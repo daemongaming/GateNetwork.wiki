@@ -20,3 +20,7 @@ Gates remain open for roughly 32 seconds IRL time, equating to 38 minutes of Min
 A wormhole connection can be closed manually when the dialer interacts with the dialing device for either gate, or when anyone interacts with the dial for the originating gate.
 
 > Tip: The "easy_mode" setting can be toggled on to allow gates to pass the maximum wormhole time threshold.
+
+***
+
+<< [Gate network rules](https://github.com/daemongaming/GateNetwork/wiki/Gate-network-rules) | [Gate usage](https://github.com/daemongaming/GateNetwork/wiki/Gate-usage) >>
