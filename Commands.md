@@ -36,3 +36,7 @@ Note: Most commands are player only, which means they should be used in-game and
     * Usage: ``/command (option) (setting)``
     * Example: ``/gate toggle easy_mode true``
     * Note: These options are still being worked on and more will be added in upcoming versions (such as op requirements, permissions, etc.)
+
+***
+
+<< [Gate usage](https://github.com/daemongaming/GateNetwork/wiki/Gate-usage)
