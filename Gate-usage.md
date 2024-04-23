@@ -12,4 +12,4 @@ If the dial is successful, a wormhole will be established. If the other gate is 
 
 ***
 
-<< [Gate usage](https://github.com/daemongaming/GateNetwork/wiki/Gate-usage) | [Commands](https://github.com/daemongaming/GateNetwork/wiki/Commands) >>
+<< [Gate network rules](https://github.com/daemongaming/GateNetwork/wiki/Gate-network-rules) | [Commands](https://github.com/daemongaming/GateNetwork/wiki/Commands) >>
